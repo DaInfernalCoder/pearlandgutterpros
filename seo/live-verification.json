@@ -1,0 +1,23 @@
+{
+  "http://pearlandgutterpros.shop/": [
+    301,
+    "https://pearlandgutterpros.shop/?seo-check=1"
+  ],
+  "http://www.pearlandgutterpros.shop/": [
+    301,
+    "https://pearlandgutterpros.shop/?seo-check=1"
+  ],
+  "https://www.pearlandgutterpros.shop/": [
+    301,
+    "https://pearlandgutterpros.shop/?seo-check=1"
+  ],
+  "booking": {
+    "status": 200,
+    "h1": [
+      "Pearland Gutter Pros"
+    ]
+  },
+  "pages": 29,
+  "redirects": 23,
+  "errors": []
+}

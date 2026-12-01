@@ -1,0 +1,46 @@
+
+SEO check: https://pearlandgutterpros.shop  pages crawled: 29
+warn [sitemap] all lastmod identical
+warn [content] /about/ thin (258 words)
+warn [content] /contact/ thin (213 words)
+warn [content] /reviews/ thin (296 words)
+warn [content] /privacy/ thin (129 words)
+warn [content] /sitemap/ thin (232 words)
+warn [cannibal] /services/gutter-cleaning/ vs /sitemap/ share 48% phrases
+warn [cannibal] /services/gutter-installation/ vs /sitemap/ share 48% phrases
+warn [cannibal] /services/gutter-repair/ vs /sitemap/ share 48% phrases
+warn [cannibal] /locations/pearland/gutter-cleaning-pearland/ vs /locations/pearland/gutter-installation-pearland/ share 49% phrases
+warn [cannibal] /locations/pearland/gutter-cleaning-pearland/ vs /locations/pearland/gutter-repair-pearland/ share 49% phrases
+warn [cannibal] /locations/pearland/gutter-cleaning-pearland/ vs /locations/friendswood/gutter-cleaning-friendswood/ share 43% phrases
+warn [cannibal] /locations/pearland/gutter-cleaning-pearland/ vs /locations/brookside-village/gutter-cleaning-brookside-village/ share 43% phrases
+warn [cannibal] /locations/pearland/gutter-cleaning-pearland/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/pearland/gutter-installation-pearland/ vs /locations/pearland/gutter-repair-pearland/ share 49% phrases
+warn [cannibal] /locations/pearland/gutter-installation-pearland/ vs /locations/friendswood/gutter-installation-friendswood/ share 42% phrases
+warn [cannibal] /locations/pearland/gutter-installation-pearland/ vs /locations/brookside-village/gutter-installation-brookside-village/ share 42% phrases
+warn [cannibal] /locations/pearland/gutter-installation-pearland/ vs /sitemap/ share 43% phrases
+warn [cannibal] /locations/pearland/gutter-repair-pearland/ vs /locations/friendswood/gutter-repair-friendswood/ share 44% phrases
+warn [cannibal] /locations/pearland/gutter-repair-pearland/ vs /locations/brookside-village/gutter-repair-brookside-village/ share 43% phrases
+warn [cannibal] /locations/pearland/gutter-repair-pearland/ vs /sitemap/ share 43% phrases
+warn [cannibal] /locations/friendswood/ vs /locations/friendswood/gutter-cleaning-friendswood/ share 40% phrases
+warn [cannibal] /locations/friendswood/ vs /locations/friendswood/gutter-installation-friendswood/ share 41% phrases
+warn [cannibal] /locations/friendswood/ vs /locations/friendswood/gutter-repair-friendswood/ share 42% phrases
+warn [cannibal] /locations/friendswood/gutter-cleaning-friendswood/ vs /locations/friendswood/gutter-installation-friendswood/ share 49% phrases
+warn [cannibal] /locations/friendswood/gutter-cleaning-friendswood/ vs /locations/friendswood/gutter-repair-friendswood/ share 50% phrases
+warn [cannibal] /locations/friendswood/gutter-cleaning-friendswood/ vs /locations/brookside-village/gutter-cleaning-brookside-village/ share 43% phrases
+warn [cannibal] /locations/friendswood/gutter-installation-friendswood/ vs /locations/friendswood/gutter-repair-friendswood/ share 50% phrases
+warn [cannibal] /locations/friendswood/gutter-installation-friendswood/ vs /locations/brookside-village/gutter-installation-brookside-village/ share 42% phrases
+warn [cannibal] /locations/friendswood/gutter-installation-friendswood/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/friendswood/gutter-repair-friendswood/ vs /locations/brookside-village/gutter-repair-brookside-village/ share 44% phrases
+warn [cannibal] /locations/friendswood/gutter-repair-friendswood/ vs /sitemap/ share 41% phrases
+warn [cannibal] /locations/brookside-village/ vs /locations/brookside-village/gutter-installation-brookside-village/ share 41% phrases
+warn [cannibal] /locations/brookside-village/gutter-cleaning-brookside-village/ vs /locations/brookside-village/gutter-installation-brookside-village/ share 48% phrases
+warn [cannibal] /locations/brookside-village/gutter-cleaning-brookside-village/ vs /locations/brookside-village/gutter-repair-brookside-village/ share 49% phrases
+warn [cannibal] /locations/brookside-village/gutter-installation-brookside-village/ vs /locations/brookside-village/gutter-repair-brookside-village/ share 48% phrases
+warn [cannibal] /locations/brookside-village/gutter-installation-brookside-village/ vs /sitemap/ share 40% phrases
+warn [cannibal] /locations/brookside-village/gutter-repair-brookside-village/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/prepare-gutters-before-heavy-rain/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/where-downspout-water-goes/ vs /sitemap/ share 41% phrases
+warn [cannibal] /blog/cleaning-or-repair-decision/ vs /sitemap/ share 40% phrases
+warn [cannibal] /services/ vs /sitemap/ share 41% phrases
+
+0 BLOCK failures, 42 warnings
