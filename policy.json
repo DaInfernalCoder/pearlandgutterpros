@@ -7,18 +7,373 @@
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
           },
           {
             "key": "Referrer-Policy",
             "value": "strict-origin-when-cross-origin"
           },
           {
-            "key": "X-Frame-Options",
-            "value": "SAMEORIGIN"
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests"
           }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/services/gutter-guards/",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-guards/index.html",
+        "destination": "/services/gutter-cleaning/#gutter-guards",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/downspouts/index.html",
+        "destination": "/services/gutter-repair/#downspouts",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/seamless-gutters/index.html",
+        "destination": "/services/gutter-installation/#seamless-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/gutter-replacement/index.html",
+        "destination": "/services/gutter-installation/#gutter-replacement",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/5-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#5-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/6-inch-gutters/index.html",
+        "destination": "/services/gutter-installation/#6-inch-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/residential-gutters/index.html",
+        "destination": "/services/gutter-installation/#residential-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/services/commercial-gutters/index.html",
+        "destination": "/services/gutter-installation/#commercial-gutters",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alvin/",
+        "destination": "/locations/#alvin",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alvin",
+        "destination": "/locations/#alvin",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/alvin/index.html",
+        "destination": "/locations/#alvin",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/brookside-village/",
+        "destination": "/locations/brookside-village/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/brookside-village",
+        "destination": "/locations/brookside-village/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/brookside-village/index.html",
+        "destination": "/locations/brookside-village/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/clear-creek/",
+        "destination": "/locations/#clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/clear-creek",
+        "destination": "/locations/#clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/clear-creek/index.html",
+        "destination": "/locations/#clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/country-place/",
+        "destination": "/locations/#country-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/country-place",
+        "destination": "/locations/#country-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/country-place/index.html",
+        "destination": "/locations/#country-place",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/friendswood/",
+        "destination": "/locations/friendswood/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/friendswood",
+        "destination": "/locations/friendswood/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/friendswood/index.html",
+        "destination": "/locations/friendswood/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston/",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/houston/index.html",
+        "destination": "/locations/#houston",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/iowa-colony/",
+        "destination": "/locations/#iowa-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/iowa-colony",
+        "destination": "/locations/#iowa-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/iowa-colony/index.html",
+        "destination": "/locations/#iowa-colony",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/manvel/",
+        "destination": "/locations/#manvel",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/manvel",
+        "destination": "/locations/#manvel",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/manvel/index.html",
+        "destination": "/locations/#manvel",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city/",
+        "destination": "/locations/#missouri-city",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city",
+        "destination": "/locations/#missouri-city",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/missouri-city/index.html",
+        "destination": "/locations/#missouri-city",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone-ranch-at-clear-creek/",
+        "destination": "/locations/#riverstone-ranch-at-clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone-ranch-at-clear-creek",
+        "destination": "/locations/#riverstone-ranch-at-clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/riverstone-ranch-at-clear-creek/index.html",
+        "destination": "/locations/#riverstone-ranch-at-clear-creek",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shadow-creek-ranch/",
+        "destination": "/locations/#shadow-creek-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shadow-creek-ranch",
+        "destination": "/locations/#shadow-creek-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/shadow-creek-ranch/index.html",
+        "destination": "/locations/#shadow-creek-ranch",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/silverlake/",
+        "destination": "/locations/#silverlake",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/silverlake",
+        "destination": "/locations/#silverlake",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/silverlake/index.html",
+        "destination": "/locations/#silverlake",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/south-belt-ellington/",
+        "destination": "/locations/#south-belt-ellington",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/south-belt-ellington",
+        "destination": "/locations/#south-belt-ellington",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/south-belt-ellington/index.html",
+        "destination": "/locations/#south-belt-ellington",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/southern-trails/",
+        "destination": "/locations/#southern-trails",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/southern-trails",
+        "destination": "/locations/#southern-trails",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/southern-trails/index.html",
+        "destination": "/locations/#southern-trails",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas",
+        "destination": "/locations/",
+        "statusCode": 301
+      },
+      {
+        "source": "/areas/index.html",
+        "destination": "/locations/",
+        "statusCode": 301
       }
     ]
   },
@@ -39,23 +394,9 @@
     }
   ],
   "files": [
+    "/2c5ae8f08858e1d805d850e29098598a.txt",
     "/about/index.html",
     "/apple-touch-icon.png",
-    "/areas/alvin/index.html",
-    "/areas/brookside-village/index.html",
-    "/areas/clear-creek/index.html",
-    "/areas/country-place/index.html",
-    "/areas/friendswood/index.html",
-    "/areas/houston/index.html",
-    "/areas/index.html",
-    "/areas/iowa-colony/index.html",
-    "/areas/manvel/index.html",
-    "/areas/missouri-city/index.html",
-    "/areas/riverstone-ranch-at-clear-creek/index.html",
-    "/areas/shadow-creek-ranch/index.html",
-    "/areas/silverlake/index.html",
-    "/areas/south-belt-ellington/index.html",
-    "/areas/southern-trails/index.html",
     "/assets/favicon.svg",
     "/assets/hero-1200.webp",
     "/assets/hero-640.webp",
@@ -65,6 +406,7 @@
     "/assets/house.jpg",
     "/assets/logo-1200.png",
     "/assets/logo.svg",
+    "/assets/seo.css",
     "/assets/site.css",
     "/assets/site.js",
     "/assets/sky-1200.webp",
@@ -73,26 +415,38 @@
     "/assets/spout-1200.webp",
     "/assets/spout-640.webp",
     "/assets/spout.jpg",
+    "/blog/cleaning-or-repair-decision/index.html",
+    "/blog/index.html",
+    "/blog/prepare-gutters-before-heavy-rain/index.html",
+    "/blog/where-downspout-water-goes/index.html",
     "/contact/index.html",
+    "/faq/index.html",
     "/favicon-192.png",
     "/favicon-96.png",
     "/favicon.ico",
+    "/gallery/index.html",
     "/index.html",
+    "/llms.txt",
+    "/locations/brookside-village/gutter-cleaning-brookside-village/index.html",
+    "/locations/brookside-village/gutter-installation-brookside-village/index.html",
+    "/locations/brookside-village/gutter-repair-brookside-village/index.html",
+    "/locations/brookside-village/index.html",
+    "/locations/friendswood/gutter-cleaning-friendswood/index.html",
+    "/locations/friendswood/gutter-installation-friendswood/index.html",
+    "/locations/friendswood/gutter-repair-friendswood/index.html",
+    "/locations/friendswood/index.html",
+    "/locations/index.html",
+    "/locations/pearland/gutter-cleaning-pearland/index.html",
+    "/locations/pearland/gutter-installation-pearland/index.html",
+    "/locations/pearland/gutter-repair-pearland/index.html",
+    "/locations/pearland/index.html",
     "/privacy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/services/5-inch-gutters/index.html",
-    "/services/6-inch-gutters/index.html",
-    "/services/commercial-gutters/index.html",
-    "/services/downspouts/index.html",
     "/services/gutter-cleaning/index.html",
-    "/services/gutter-guards/index.html",
     "/services/gutter-installation/index.html",
     "/services/gutter-repair/index.html",
-    "/services/gutter-replacement/index.html",
     "/services/index.html",
-    "/services/residential-gutters/index.html",
-    "/services/seamless-gutters/index.html",
-    "/site-config.json",
     "/sitemap.xml",
     "/sitemap/index.html"
   ]
